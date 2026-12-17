@@ -10,6 +10,9 @@ module.exports = {
   ],
   theme: {
     extend: {
+      gridTemplateColumns: {
+        '13': 'repeat(13, minmax(0, 1fr))',
+      },
       colors: {
         // Mendaftarkan warna kustom agar ProductCard Anda tidak error warnanya
         brand: {
